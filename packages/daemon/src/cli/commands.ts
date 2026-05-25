@@ -21,6 +21,7 @@ Commands:
 Surfaces:
   claude-desktop             Claude Desktop App
   claude-code                Claude Code
+  codex                      OpenAI Codex CLI (stub pending MCP support)
   cursor                     Cursor
   all                        Every surface above
 

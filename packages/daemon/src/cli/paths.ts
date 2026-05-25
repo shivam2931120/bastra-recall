@@ -22,3 +22,4 @@ export const CLAUDE_DESKTOP_CONFIG = resolve(
 export const CLAUDE_CODE_CONFIG = resolve(homedir(), ".claude.json");
 export const CLAUDE_CODE_SETTINGS = resolve(homedir(), ".claude/settings.json");
 export const CURSOR_CONFIG = resolve(homedir(), ".cursor/mcp.json");
+export const CODEX_CONFIG_DIR = resolve(homedir(), ".codex");
